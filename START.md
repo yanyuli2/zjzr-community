@@ -1,41 +1,34 @@
-# 在电脑上开一支新球队
+# fix131 源码使用与存档说明
 
-请配对使用 `zjzr-fix131-source.zip` 与 `zjzr-fix131-local.apk`。电脑端处理比赛和存档，模拟器显示游戏。只装 APK 无法完整游玩。
+**安卓安装包已下架。当前仅提供源码和文档，无法直接安装游戏。** 电脑端可独立启动本地服务。公开源码缺少完整客户端及配套构建工具，原版 APK 也不能直接连接此服务。
 
-## 第一次启动
+[fix131 发布页](https://github.com/yanyuli2/zjzr-community/releases/tag/fix131)保留了首发的源码 ZIP、`START.md` 和 `SHA256SUMS.txt`。旧附件、源码压缩包和标签中的 APK 下载说明已失效。校验清单里仍有原 APK 的历史摘要，当前无需下载或校验该文件。
 
-1. 准备一台 Windows 电脑、Node.js 24.15.0 和带 ADB 的独立安卓模拟器。已实测竖屏 720 × 1280。请用空白模拟器，不登录个人账号，不导入相册和通讯录。安装包与旧客户端同包名，别装在已有游戏或重要存档的设备上。
-2. 将源码 ZIP 完整解压到新的可写目录。将 APK 放在解压后 `start-local.js` 旁边。源码使用 Node 内置 SQLite，**无需安装 npm 依赖**。
-3. 从含 `start-local.js` 的目录打开 PowerShell，运行以下命令。看到 `fix131 local ready` 后保留这个窗口。
+## 运行电脑端服务
+
+1. 准备 Node.js 24.15.0。将源码解压到新的可写目录，保留 `start-local.js` 和 `server/` 的相对位置。服务使用 Node 内置 SQLite，无需安装 npm 依赖。
+2. 在含 `start-local.js` 的目录打开 PowerShell，运行以下命令。看到 `fix131 local ready` 表示服务已经就绪。服务仅监听本机地址，按 Ctrl+C 退出。
 
 ```powershell
 node --version
 node .\start-local.js
 ```
 
-4. 在独立模拟器中打开普通 ADB 调试。另开一个 PowerShell，进入同一目录。以下命令假设可以从命令行运行 `adb`。如果使用模拟器自带的工具，请将 `adb` 换成它的完整路径。先查看列表，确认目标是新建的空白实例。
+## 已有本地测试环境的存档与连接
 
-```powershell
-adb devices
-```
+仅适用于已经有权使用配套本地客户端且已完成安装的用户。只运行电脑端服务不会打开游戏。请勿向 Issues 上传安装包、密钥或存档。
 
-5. 将下方的 `SERIAL` 替换成刚才核对过的序列号。先确认包名查询和转发列表都为空。如有已有安装或端口占用，请另建空实例。
+1. 使用独立安卓模拟器，在 PowerShell 运行 `adb devices`，核对测试实例的序列号。若使用模拟器自带的 ADB，请将 `adb` 换成其完整路径。
+2. 将下方的 `SERIAL` 替换为该序列号，先检查已有转发。仅在对应端口空闲时为该测试实例建立所需的本机转发。
 
 ```powershell
 $device = 'SERIAL'
-adb -s $device shell pm path com.xianyugame.zjzr.mi
 adb -s $device reverse --list
-```
-
-6. 安装后只为该模拟器建立两条本机转发。
-
-```powershell
-adb -s $device install .\zjzr-fix131-local.apk
 adb -s $device reverse tcp:21080 tcp:23780
 adb -s $device reverse tcp:8091 tcp:23791
 ```
 
-7. 打开游戏。旧版 Android 客户端可能索取电话、定位、文件、通知等权限。测试时全部关闭了可选项。看到“本地单机”后，**留空点登录**使用默认档 `guest`，也可输入 1 至 20 位字母、数字或下划线作为新档名。无需注册和密码。首次进游戏按主席提示建队。队名也请用虚构名字。
+3. 使用原存档名进入同一支球队。留空会进入默认档 `guest`。请关闭电话、定位、文件和通知等非必要权限。
 
 ## 以后怎样接着玩
 
