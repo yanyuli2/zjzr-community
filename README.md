@@ -1,6 +1,6 @@
 # 《最佳阵容》本地单机交流版
 
-**非官方同好项目 · fix131 仅提供源码和文档 · 资料征集中**
+**非官方同好项目 · fix131 自备原包，本地生成客户端 · 资料征集中**
 
 还记得你第一次拿到 B 级联赛冠军时，用的哪套阵容吗？或者你当年攒了多久，才换到第一件神奇装备？
 
@@ -12,9 +12,17 @@
 >
 > 如您是权利人或其授权代表，认为本项目中的内容侵犯了您的权益，请通过 [GitHub Issues](https://github.com/yanyuli2/zjzr-community/issues) 联系维护者，注明相关内容的位置及权利依据。我们会尽快核实，并及时移除侵权内容。请勿在公开留言中上传身份证件、联系方式或未公开的授权文件。
 
-> **当前仅提供源码和文档，无法直接安装游戏。**
->
-> fix131 的安卓安装包已下架。源码可启动电脑端本地服务，无法单独生成完整客户端。原版 APK 也不能直接连接此服务。旧版附件中的 APK 下载说明已失效，请以[当前使用说明](https://github.com/yanyuli2/zjzr-community/blob/main/START.md)为准。
+## 从哪里开始
+
+**需要自备匹配的原版 APK。** 项目不提供 APK。请只使用你有权使用和修改的原版文件。Windows 助手在本机生成客户端，实际游玩还需要独立安卓模拟器、Node.js 和两条本机 ADB 转发。
+
+1. [先看安装说明和原包校验值](https://github.com/yanyuli2/zjzr-community/blob/main/START.md)，再下载 [Windows 本地助手](https://github.com/yanyuli2/zjzr-community/releases/download/fix131/zjzr-fix131-local-kit.zip)。把自备原包拖到 `LocalMatch.exe` 上。
+2. **从零建队**可直接启动助手包的 `StartService.cmd`，游戏里留空进入 `guest`。
+3. **想先试后期玩法**可另下 [全解锁示例档](https://github.com/yanyuli2/zjzr-community/releases/download/fix131/zjzr-fix131-showcase.zip)。单独解压，关闭其他服务，只运行示例档的 `StartService.cmd`，在游戏里输入 **`showcase`**。不要覆盖或合并已有存档。
+
+示例队「绿茵同好队」为全新合成档。球队 150 级，48 名球员，15 套阵型，351 关三星。全解锁指已实现的本地玩法入口。资源正常消耗，球员收集和继承仍有条件。真实联机、历史赛事及未完成功能不在此列。
+
+[全部下载与文件校验](https://github.com/yanyuli2/zjzr-community/releases/tag/fix131) · [助手源码和构建说明](tools/local-match/) · [实测限制与常见问题](START.md)
 
 - **想研究玩法**　从 [本地入口](start-local.js)、[比赛与养成逻辑](server/tcp-server/handlers/) 和 [客户端补丁](client-patch/Application.lua) 开始。
 - **想了解实测结果**　以下记录来自此前的独立测试环境。

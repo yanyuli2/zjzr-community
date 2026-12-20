@@ -1,0 +1,56 @@
+本机修复助手  ·  fix131  ·  社区版
+==============================================
+
+非官方、非营利，本包仅用于本地学习交流。请只使用自己有权使用的原包。不要上传生成的 APK、个人存档或本机签名密钥。
+
+第一步  生成安装包
+
+1. 在 Windows 上完整解压到新的可写目录。建议使用 Windows 10 或 11 和 .NET Framework 4.8。生成 APK 不需要 Java、Android SDK、Node.js 或联网下载。
+2. 把一个原版 APK 拖到 LocalMatch.exe 图标上，或双击它，再把原包拖入窗口。也可以点击“选择原版 APK”。
+3. 看到“安装包已生成”后，点击“打开输出目录并选中文件”。原包只读。每次另存新文件，输出盘建议留出至少 300 MB。
+   输出目录    %LOCALAPPDATA%\LocalMatchKit\fix131\output
+   签名目录    %LOCALAPPDATA%\LocalMatchKit\fix131\identity
+
+仅支持已核对的 1.apk，文件可以改名。4.4 版、旧修复包、其他渠道包和损坏包会被拒绝。
+原版文件 SHA-256
+30a718d6b93ba3502db59c23765d5e11a524efda20ae36ad5e20b231fd212ef8
+
+如需核对，在 PowerShell 运行
+Get-FileHash -LiteralPath 'D:\Games\1.apk' -Algorithm SHA256
+
+首次成功生成时，助手会在本机为当前 Windows 用户创建独立签名，后续沿用。密钥由当前用户的 Windows 数据保护机制加密。不要删除、替换或分享签名目录。换电脑、重装系统或换用户后可能无法沿用原签名。签名损坏时请先检查原 Windows 用户和备份。
+助手本身没有 Windows 发布者签名。安卓包使用自签名，验证范围为本次测试的雷电模拟器，其他安卓版本或设备未逐一验证。
+
+原包可能含旧 SDK，未完成所有第三方联网行为审计。建议让独立模拟器与外网隔离，仅保留电脑本机 ADB 连接。
+
+第二步  进入游戏
+
+生成 APK 和实际游玩分开进行。游戏需要电脑端服务和两条端口转发。工具不会自行安装软件、修改系统或连接模拟器。
+
+1. 准备 Node.js 24.15.0、带 ADB 的安卓模拟器和一个全新独立实例。只在该实例中安装生成的 APK。请勿覆盖原版或其他签名的同包名应用。无需开启 root，可拒绝电话、定位、文件等非必要权限。
+2. 双击 StartService.cmd，看到 fix131 local ready 后保持窗口开启。电脑端服务已包含在 service 文件夹中，无需另下源码或安装 npm 依赖。也可以在 service 目录运行 node .\start-local.js。
+3. 用 PowerShell 检查模拟器序列号和转发。以下命令要求可直接使用 adb。若使用模拟器自带的 adb.exe，可在其所在目录将 adb 改为 .\adb.exe。
+
+adb devices
+$device = '替换成独立实例序列号'
+adb -s $device reverse --list
+
+确认实例正确且 21080 和 8091 没有旧转发，再运行
+
+adb -s $device reverse tcp:21080 tcp:23780
+adb -s $device reverse tcp:8091 tcp:23791
+
+4. 打开游戏。在“本地单机”页留空使用 guest，或填 1 至 20 个英文字母、数字或下划线。点击“进入球队”。首次使用此名称会进入建队，重进时使用完全相同的名称。这里是本地存档名，不提供账号认证。请勿填写真实账号、密码或联系方式。电脑服务只应在本机使用。
+5. 测试完关闭游戏，在原 PowerShell 窗口核对转发并只移除刚才建立的两项。服务窗口按 Ctrl+C 退出。
+
+adb -s $device reverse --list
+adb -s $device reverse --remove tcp:21080
+adb -s $device reverse --remove tcp:8091
+
+以后再玩
+
+保留整个解压目录及签名目录。存档在电脑端 service\save 中。关闭服务后备份整个 save 文件夹。重新启动服务和模拟器后，检查转发再进入原存档。不必重新生成 APK。
+若提示无法连接，核对服务窗口、实例序列号和端口转发。若提示签名冲突，改用全新独立实例。请勿为此删除原应用或原存档。
+本包不含原版 APK、可安装的游戏、签名私钥、玩家数据库、Node.js 或模拟器。
+体验示例队时请单独解压 zjzr-fix131-showcase.zip，关闭其他电脑端服务，只运行示例档自己的 StartService.cmd，填 showcase 进入。不要合并存档。
+使用说明 https://github.com/yanyuli2/zjzr-community/blob/main/START.md

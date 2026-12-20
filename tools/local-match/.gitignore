@@ -1,0 +1,5 @@
+/kit/
+/*.zip
+/src/*.bin
+/src/Application.lua
+/src/portraits.json
