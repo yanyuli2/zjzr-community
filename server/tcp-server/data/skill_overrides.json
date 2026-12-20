@@ -1,0 +1,1926 @@
+{
+ "库尔图瓦": {
+  "active": "YDM",
+  "passive": "hp_up",
+  "num": "1",
+  "state": "JIESHA",
+  "ult": "5311",
+  "bond": "孔帕尼",
+  "bondAttr": "守门"
+ },
+ "奥布拉克": {
+  "active": "HWX",
+  "passive": "keep_up",
+  "num": "23",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "戈丁",
+  "bondAttr": "守门"
+ },
+ "德赫亚": {
+  "active": "YDM",
+  "passive": "hp_up",
+  "num": "22",
+  "state": "JIESHA",
+  "ult": "4222",
+  "bond": "拉莫斯",
+  "bondAttr": "守门"
+ },
+ "卡西利亚斯": {
+  "active": "yuhuo_chongsheng",
+  "passive": "hp_up",
+  "num": "1",
+  "state": "JIESHA",
+  "ult": "4222",
+  "bond": "罗伯特卡洛斯",
+  "bondAttr": "体力"
+ },
+ "纳瓦斯": {
+  "active": "YDM",
+  "passive": "hp_up",
+  "num": "22",
+  "state": "SUDZ",
+  "ult": "4222",
+  "bond": "拉莫斯",
+  "bondAttr": "守门"
+ },
+ "雅辛": {
+  "active": "yuhuo_chongsheng",
+  "passive": "hp_up",
+  "num": "1",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "马特乌斯",
+  "bondAttr": "体力"
+ },
+ "佐夫": {
+  "active": "HWX",
+  "passive": "keep_up",
+  "num": "23",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "马尔蒂尼",
+  "bondAttr": "守门"
+ },
+ "布拉沃": {
+  "active": "yuhuo_chongsheng",
+  "passive": "hp_up",
+  "num": "1",
+  "state": "JIESHA",
+  "ult": "3133",
+  "bond": "皮克",
+  "bondAttr": "体力"
+ },
+ "苏比萨雷塔": {
+  "active": "HWX",
+  "passive": "hp_up",
+  "num": "23",
+  "state": "SUDZ",
+  "ult": "3133",
+  "bond": "皮克",
+  "bondAttr": "体力"
+ },
+ "诺伊尔": {
+  "active": "HWX",
+  "passive": "hp_up",
+  "num": "23",
+  "state": "SUDZ",
+  "ult": "3133",
+  "bond": "博阿滕",
+  "bondAttr": "守门"
+ },
+ "卡恩": {
+  "active": "yuhuo_chongsheng",
+  "passive": "hp_up",
+  "num": "1",
+  "state": "JIESHA",
+  "ult": "3133",
+  "bond": "博阿滕",
+  "bondAttr": "体力"
+ },
+ "舒梅切尔": {
+  "active": "YDM",
+  "passive": "hp_up",
+  "num": "22",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "特里",
+  "bondAttr": "守门"
+ },
+ "希曼": {
+  "active": "yuhuo_chongsheng",
+  "passive": "hp_up",
+  "num": "1",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "维埃拉",
+  "bondAttr": "体力"
+ },
+ "切赫": {
+  "active": "YDM",
+  "passive": "hp_up",
+  "num": "22",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "加里内维尔",
+  "bondAttr": "守门"
+ },
+ "布冯": {
+  "active": "HWX",
+  "passive": "keep_up",
+  "num": "23",
+  "state": "JIESHA",
+  "ult": "3232",
+  "bond": "博格巴",
+  "bondAttr": "守门"
+ },
+ "范德萨": {
+  "active": "YDM",
+  "passive": "keep_up",
+  "num": "1",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "埃弗拉",
+  "bondAttr": "守门"
+ },
+ "迪达": {
+  "active": "yuhuo_chongsheng",
+  "passive": "keep_up",
+  "num": "22",
+  "state": "SUDZ",
+  "ult": "4222",
+  "bond": "大卫路易斯",
+  "bondAttr": "体力"
+ },
+ "莱曼": {
+  "active": "HWX",
+  "passive": "keep_up",
+  "num": "23",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "胡梅尔斯",
+  "bondAttr": "体力"
+ },
+ "卡西利亚": {
+  "active": "yuhuo_chongsheng",
+  "passive": "hp_up",
+  "num": "22",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "卡瓦哈尔",
+  "bondAttr": "体力"
+ },
+ "特尔施特根": {
+  "active": "HWX",
+  "passive": "hp_up",
+  "num": "23",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "乌姆蒂蒂",
+  "bondAttr": "守门"
+ },
+ "莫亚": {
+  "active": "YDM",
+  "passive": "hp_up",
+  "num": "1",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "萨维奇",
+  "bondAttr": "守门"
+ },
+ "奥乔亚": {
+  "active": "HWX",
+  "passive": "keep_up",
+  "num": "23",
+  "state": "SUDZ",
+  "bond": "威林顿",
+  "bondAttr": "体力"
+ },
+ "阿尔瓦莱兹": {
+  "active": "YDM",
+  "passive": "keep_up",
+  "num": "22",
+  "state": "SUDZ",
+  "bond": "卡斯特罗",
+  "bondAttr": "守门"
+ },
+ "阿雷奥拉": {
+  "active": "yuhuo_chongsheng",
+  "passive": "hp_up",
+  "num": "1",
+  "state": "QZGS",
+  "bond": "纳乔",
+  "bondAttr": "守门"
+ },
+ "卡梅尼": {
+  "active": "HWX",
+  "passive": "hp_up",
+  "num": "22"
+ },
+ "托尼奥": {
+  "active": "YDM",
+  "passive": "hp_up",
+  "num": "22"
+ },
+ "迭戈阿尔维斯": {
+  "active": "yuhuo_chongsheng",
+  "passive": "hp_up",
+  "num": "1"
+ },
+ "李福胜": {
+  "active": "YDM",
+  "passive": "keep_up",
+  "num": "23"
+ },
+ "王大雷": {
+  "passive": "hp_up"
+ },
+ "多梅内克": {
+  "passive": "hp_up"
+ },
+ "瑞恩": {
+  "active": "YDM"
+ },
+ "本泽马": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "9",
+  "state": "JIESHA",
+  "ult": "4222",
+  "bond": "C罗",
+  "bondAttr": "弹跳"
+ },
+ "C罗": {
+  "active": "JS",
+  "passive": "jump_up",
+  "num": "7",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "J罗德里德斯",
+  "bondAttr": "弹跳"
+ },
+ "劳尔": {
+  "active": "DGJG",
+  "passive": "jump_up",
+  "num": "14",
+  "state": "JIESHA",
+  "ult": "4222",
+  "bond": "J罗德里德斯",
+  "bondAttr": "弹跳"
+ },
+ "迪斯蒂法诺": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "9",
+  "state": "JIESHA",
+  "ult": "4222",
+  "bond": "齐达内",
+  "bondAttr": "弹跳"
+ },
+ "贝尔": {
+  "active": "DGJG",
+  "passive": "jump_up",
+  "num": "10",
+  "state": "JIESHA",
+  "ult": "4222",
+  "bond": "C罗",
+  "bondAttr": "弹跳"
+ },
+ "阿圭罗": {
+  "active": "BLCS",
+  "passive": "kick_up",
+  "num": "17",
+  "state": "JIESHA",
+  "ult": "3133",
+  "bond": "梅西",
+  "bondAttr": "射门"
+ },
+ "坎通纳": {
+  "active": "DGJG",
+  "passive": "jump_up",
+  "num": "10",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "贝克汉姆",
+  "bondAttr": "弹跳"
+ },
+ "鲁尼": {
+  "active": "DGJG",
+  "passive": "jump_up",
+  "num": "9",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "坎通纳",
+  "bondAttr": "弹跳"
+ },
+ "范尼斯特鲁伊": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "18",
+  "state": "JIESHA",
+  "ult": "3232",
+  "bond": "贝克汉姆",
+  "bondAttr": "弹跳"
+ },
+ "罗本": {
+  "active": "JS",
+  "passive": "jump_up",
+  "num": "14",
+  "state": "JIESHA",
+  "ult": "3232",
+  "bond": "范尼",
+  "bondAttr": "弹跳"
+ },
+ "法尔考": {
+  "active": "JS",
+  "passive": "jump_up",
+  "num": "14",
+  "state": "JIESHA",
+  "ult": "3232",
+  "bond": "迭戈科斯塔",
+  "bondAttr": "弹跳"
+ },
+ "迭戈科斯塔": {
+  "active": "DGJG",
+  "passive": "jump_up",
+  "num": "9",
+  "state": "JIESHA",
+  "ult": "3232",
+  "bond": "科克",
+  "bondAttr": "弹跳"
+ },
+ "托雷斯": {
+  "active": "DGJG",
+  "passive": "jump_up",
+  "num": "10",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "科克",
+  "bondAttr": "弹跳"
+ },
+ "格里兹曼": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "18",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "托雷斯",
+  "bondAttr": "弹跳"
+ },
+ "梅西": {
+  "active": "JZCS",
+  "passive": "kick_up",
+  "num": "10",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "伊涅斯塔",
+  "bondAttr": "射门"
+ },
+ "亨利": {
+  "active": "TQBK",
+  "passive": "kick_up",
+  "num": "14",
+  "state": "JIESHA",
+  "ult": "4222",
+  "bond": "博格坎普",
+  "bondAttr": "射门"
+ },
+ "苏亚雷斯": {
+  "active": "MSTP",
+  "passive": "att_up",
+  "num": "9",
+  "state": "SUDZ",
+  "ult": "3133",
+  "bond": "梅西",
+  "bondAttr": "射门"
+ },
+ "内马尔": {
+  "active": "BLCS",
+  "passive": "kick_up",
+  "num": "18",
+  "state": "SUDZ",
+  "ult": "3133",
+  "bond": "梅西",
+  "bondAttr": "射门"
+ },
+ "克鲁伊夫": {
+  "active": "JZCS",
+  "passive": "kick_up",
+  "num": "14",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "普拉蒂尼",
+  "bondAttr": "射门"
+ },
+ "罗纳尔多": {
+  "active": "BLCS",
+  "passive": "kick_up",
+  "num": "18",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "博比查尔顿",
+  "bondAttr": "射门"
+ },
+ "贝利": {
+  "active": "MSTP",
+  "passive": "att_up",
+  "num": "9",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "贝肯鲍尔",
+  "bondAttr": "射门"
+ },
+ "马拉多纳": {
+  "active": "JS",
+  "passive": "kick_up",
+  "num": "10",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "贝利",
+  "bondAttr": "射门"
+ },
+ "博比查尔顿": {
+  "active": "MSTP",
+  "passive": "kick_up",
+  "num": "7",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "罗纳尔多",
+  "bondAttr": "射门"
+ },
+ "克林斯曼": {
+  "active": "DGJG",
+  "passive": "jump_up",
+  "num": "10",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "托马斯穆勒",
+  "bondAttr": "弹跳"
+ },
+ "克洛泽": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "14",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "克洛泽",
+  "bondAttr": "弹跳"
+ },
+ "托马斯穆勒": {
+  "active": "JS",
+  "passive": "jump_up",
+  "num": "20",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "里瓦尔多",
+  "bondAttr": "弹跳"
+ },
+ "伊瓜因": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "18",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "阿扎尔",
+  "bondAttr": "弹跳"
+ },
+ "巴乔": {
+  "active": "JZCS",
+  "passive": "jump_up",
+  "num": "10",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "阿尔贝蒂尼",
+  "bondAttr": "弹跳"
+ },
+ "皮耶罗": {
+  "active": "BLCS",
+  "passive": "hp_up",
+  "num": "10",
+  "state": "SUDZ",
+  "ult": "4222",
+  "bond": "特维斯",
+  "bondAttr": "射门"
+ },
+ "伊布": {
+  "active": "BLCS",
+  "passive": "kick_up",
+  "num": "18",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "卡卡",
+  "bondAttr": "射门"
+ },
+ "巴蒂斯图塔": {
+  "active": "TQBK",
+  "passive": "kick_up",
+  "num": "9",
+  "state": "SUDZ",
+  "ult": "4222",
+  "bond": "达沃苏克",
+  "bondAttr": "突破"
+ },
+ "舍甫琴科": {
+  "active": "DGJG",
+  "passive": "jump_up",
+  "num": "7_1",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "乔治维亚",
+  "bondAttr": "弹跳"
+ },
+ "范巴斯滕": {
+  "active": "JZCS",
+  "passive": "hp_up",
+  "num": "7_1",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "古利特",
+  "bondAttr": "弹跳"
+ },
+ "乔治维亚": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "9",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "舍甫琴科",
+  "bondAttr": "弹跳"
+ },
+ "纳尼": {
+  "active": "JZCS",
+  "passive": "hp_up",
+  "num": "18",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "范德法特",
+  "bondAttr": "体力"
+ },
+ "索尔达多": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "9",
+  "state": "SUDZ",
+  "ult": "4222",
+  "bond": "舍甫琴科",
+  "bondAttr": "体力"
+ },
+ "范佩西": {
+  "active": "TQBK",
+  "passive": "att_up",
+  "num": "20",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "范尼斯特鲁伊",
+  "bondAttr": "射门"
+ },
+ "达沃苏克": {
+  "active": "DGJG",
+  "passive": "kick_up",
+  "num": "18",
+  "state": "SUDZ",
+  "ult": "4222",
+  "bond": "古蒂",
+  "bondAttr": "突破"
+ },
+ "大因扎吉": {
+  "active": "JZCS",
+  "passive": "kick_up",
+  "num": "18",
+  "bond": "李惠堂",
+  "bondAttr": "射门"
+ },
+ "特维斯": {
+  "active": "BLCS",
+  "passive": "kick_up",
+  "num": "11",
+  "bond": "博格巴",
+  "bondAttr": "射门"
+ },
+ "阿杜里兹": {
+  "active": "JZCS",
+  "passive": "hp_up",
+  "num": "14",
+  "bond": "巨星梅西",
+  "bondAttr": "射门"
+ },
+ "巴洛特利": {
+  "active": "BLCS",
+  "passive": "kick_up",
+  "num": "19",
+  "bond": "巨星梅西",
+  "bondAttr": "突破"
+ },
+ "巨星梅西": {
+  "active": "JZCS",
+  "passive": "kick_up",
+  "num": "10",
+  "bond": "华金",
+  "bondAttr": "突破"
+ },
+ "内格雷多": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "9",
+  "bond": "萨尔瓦多",
+  "bondAttr": "弹跳"
+ },
+ "乌切": {
+  "active": "DGJG",
+  "passive": "hp_up",
+  "num": "7",
+  "bond": "巨星C罗",
+  "bondAttr": "弹跳"
+ },
+ "洛伦特": {
+  "active": "JS",
+  "passive": "kick_up",
+  "num": "18",
+  "bond": "雷耶斯",
+  "bondAttr": "射门"
+ },
+ "巨星C罗": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "14",
+  "bond": "乌切",
+  "bondAttr": "弹跳"
+ },
+ "古埃拉": {
+  "active": "BLCS",
+  "passive": "hp_up",
+  "num": "14"
+ },
+ "圣克鲁兹": {
+  "active": "MSTP",
+  "passive": "att_up",
+  "num": "9"
+ },
+ "萨尔瓦多": {
+  "active": "TQBK",
+  "passive": "jump_up",
+  "num": "17"
+ },
+ "宿陌陌": {
+  "active": "JS",
+  "passive": "jump_up"
+ },
+ "青训梅西": {
+  "active": "JZCS",
+  "passive": "kick_up"
+ },
+ "穆尼尔": {
+  "active": "BLCS",
+  "passive": "kick_up"
+ },
+ "青训C罗": {
+  "active": "JZCS",
+  "passive": "kick_up"
+ },
+ "威廉姆斯": {
+  "active": "JS",
+  "passive": "jump_up"
+ },
+ "戈麦斯": {
+  "active": "JS",
+  "passive": "jump_up"
+ },
+ "巴卡利": {
+  "active": "BLCS"
+ },
+ "张玉宁": {
+  "active": "JS"
+ },
+ "郜林": {
+  "active": "TQBK"
+ },
+ "图兰": {
+  "active": "CCCD",
+  "passive": "hp_up",
+  "num": "11",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "伊涅斯塔",
+  "bondAttr": "体力"
+ },
+ "菲戈": {
+  "active": "MSTP",
+  "passive": "kick_up",
+  "num": "7_2",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "巴拉克",
+  "bondAttr": "射门"
+ },
+ "伊涅斯塔": {
+  "active": "CCCD",
+  "passive": "kick_up",
+  "num": "11",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "菲戈",
+  "bondAttr": "射门"
+ },
+ "拉基蒂奇": {
+  "active": "CCCD",
+  "passive": "hp_up",
+  "num": "21",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "伊涅斯塔",
+  "bondAttr": "体力"
+ },
+ "加比": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "15",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "科克",
+  "bondAttr": "突破"
+ },
+ "萨乌尔": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "11",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "科克",
+  "bondAttr": "体力"
+ },
+ "科克": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "7",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "胡安弗兰",
+  "bondAttr": "射门"
+ },
+ "阿扎尔": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "7",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "伊瓜因",
+  "bondAttr": "体力"
+ },
+ "里瓦尔多": {
+  "active": "JZCQ",
+  "passive": "pass_up",
+  "num": "21",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "托马斯穆勒",
+  "bondAttr": "传球"
+ },
+ "托蒂": {
+  "active": "JZCQ",
+  "passive": "pass_up",
+  "num": "11",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "克洛泽",
+  "bondAttr": "传球"
+ },
+ "莫德里奇": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "17",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "齐达内",
+  "bondAttr": "体力"
+ },
+ "齐达内": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "21",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "C罗",
+  "bondAttr": "体力"
+ },
+ "J罗德里格斯": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "11",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "克罗斯",
+  "bondAttr": "体力"
+ },
+ "普拉蒂尼": {
+  "active": "CCCD",
+  "passive": "hp_up",
+  "num": "11",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "克鲁伊夫",
+  "bondAttr": "体力"
+ },
+ "大卫席尔瓦": {
+  "active": "CCCD",
+  "passive": "hp_up",
+  "num": "21",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "菲戈",
+  "bondAttr": "体力"
+ },
+ "迪玛利亚": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "17",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "贝克汉姆",
+  "bondAttr": "突破"
+ },
+ "贝克汉姆": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "7_2",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "斯科尔斯",
+  "bondAttr": "射门"
+ },
+ "吉格斯": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "11",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "贝克汉姆",
+  "bondAttr": "体力"
+ },
+ "卡卡": {
+  "active": "CCCD",
+  "passive": "att_up",
+  "num": "10",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "伊布",
+  "bondAttr": "体力"
+ },
+ "古利特": {
+  "active": "CCCD",
+  "passive": "hp_up",
+  "num": "10",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "范巴斯滕",
+  "bondAttr": "体力"
+ },
+ "西多夫": {
+  "active": "JZCQ",
+  "passive": "pass_up",
+  "num": "17",
+  "state": "JIESHA",
+  "ult": "3232",
+  "bond": "戴维斯",
+  "bondAttr": "突破"
+ },
+ "鲁伊科斯塔": {
+  "active": "CCCD",
+  "passive": "hp_up",
+  "num": "10",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "菲戈",
+  "bondAttr": "传球"
+ },
+ "博格巴": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "12",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "贝克汉姆",
+  "bondAttr": "突破"
+ },
+ "皮尔洛": {
+  "active": "CCCD",
+  "passive": "att_up",
+  "num": "21",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "巴乔",
+  "bondAttr": "体力"
+ },
+ "大劳德鲁普": {
+  "active": "CCCD",
+  "passive": "hp_up",
+  "num": "10",
+  "state": "SUDZ",
+  "ult": "3133",
+  "bond": "罗纳德科曼",
+  "bondAttr": "传球"
+ },
+ "范德法特": {
+  "active": "MSTP",
+  "passive": "hp_up",
+  "num": "7",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "佩佩",
+  "bondAttr": "传球"
+ },
+ "里贝里": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "7_2",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "罗本",
+  "bondAttr": "传球"
+ },
+ "里克尔梅": {
+  "active": "CCCD",
+  "passive": "hp_up",
+  "num": "10",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "贝隆",
+  "bondAttr": "传球"
+ },
+ "贝隆": {
+  "active": "CCCD",
+  "passive": "pass_up",
+  "num": "7_2",
+  "state": "JIESHA",
+  "ult": "3133",
+  "bond": "西蒙尼",
+  "bondAttr": "突破"
+ },
+ "斯耐德": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "10",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "范佩西",
+  "bondAttr": "传球"
+ },
+ "古蒂": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "7_2",
+  "state": "SUDZ",
+  "ult": "4222",
+  "bond": "达沃苏克",
+  "bondAttr": "传球"
+ },
+ "科瓦契奇": {
+  "active": "JZCQ",
+  "passive": "pass_up",
+  "num": "10",
+  "bond": "乾贵士",
+  "bondAttr": "传球"
+ },
+ "卡塞米罗": {
+  "active": "CCCD",
+  "passive": "pass_up",
+  "num": "11",
+  "bond": "比达尔",
+  "bondAttr": "传球"
+ },
+ "费古利": {
+  "active": "CCCD",
+  "passive": "att_up",
+  "num": "10",
+  "bond": "埃尔扎尔",
+  "bondAttr": "传球"
+ },
+ "埃尔扎尔": {
+  "active": "CCCD",
+  "passive": "hp_up",
+  "num": "7",
+  "bond": "费古利",
+  "bondAttr": "传球"
+ },
+ "拉菲尼亚": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "11",
+  "bond": "塞尔吉罗贝托",
+  "bondAttr": "突破"
+ },
+ "塞尔吉罗贝托": {
+  "active": "JZCQ",
+  "passive": "pass_up",
+  "num": "17",
+  "bond": "拉菲尼亚",
+  "bondAttr": "突破"
+ },
+ "乾贵士": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "11",
+  "bond": "科瓦契奇",
+  "bondAttr": "突破"
+ },
+ "华金": {
+  "active": "CCCD",
+  "passive": "pass_up",
+  "num": "11",
+  "bond": "巨星梅西",
+  "bondAttr": "突破"
+ },
+ "雷耶斯": {
+  "active": "JZCQ",
+  "passive": "att_up",
+  "num": "7",
+  "bond": "洛伦特",
+  "bondAttr": "射门"
+ },
+ "博班": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "21",
+  "bond": "达沃苏克",
+  "bondAttr": "突破"
+ },
+ "李惠堂": {
+  "active": "MSTP",
+  "passive": "hp_up",
+  "num": "7_2",
+  "ult": "5311",
+  "bond": "亚亚图雷"
+ },
+ "埃鲁斯通多": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "10"
+ },
+ "彭伟国": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "10"
+ },
+ "武磊": {
+  "active": "JZCQ",
+  "passive": "hp_up",
+  "num": "20"
+ },
+ "何塞": {
+  "active": "CCCD",
+  "passive": "pass_up"
+ },
+ "张稀哲": {
+  "active": "CCCD"
+ },
+ "O.托雷斯": {
+  "active": "CCCD"
+ },
+ "哈维": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "8",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "普约尔",
+  "bondAttr": "抢断"
+ },
+ "维埃拉": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "15",
+  "state": "SUDJ",
+  "ult": "4222",
+  "bond": "亨利",
+  "bondAttr": "抢断"
+ },
+ "博比摩尔": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "5",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "巴雷西",
+  "bondAttr": "拦截"
+ },
+ "马特乌斯": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "8",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "贝肯鲍尔",
+  "bondAttr": "抢断"
+ },
+ "布斯克茨": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "15",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "菲戈",
+  "bondAttr": "抢断"
+ },
+ "克罗斯": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "8",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "雷东多",
+  "bondAttr": "拦截"
+ },
+ "伊斯科": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "6",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "克罗斯",
+  "bondAttr": "拦截"
+ },
+ "雷东多": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "6",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "罗伯特卡洛斯",
+  "bondAttr": "拦截"
+ },
+ "罗伊基恩": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "16",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "斯科尔斯",
+  "bondAttr": "抢断"
+ },
+ "斯科尔斯": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "8",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "加里内维尔",
+  "bondAttr": "抢断"
+ },
+ "胡安弗兰": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "8",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "戈丁",
+  "bondAttr": "抢断"
+ },
+ "蒂亚戈": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "16",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "胡安弗兰",
+  "bondAttr": "抢断"
+ },
+ "巴拉克": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "8",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "博阿滕",
+  "bondAttr": "抢断"
+ },
+ "戴维斯": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "6",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "西多夫",
+  "bondAttr": "体力"
+ },
+ "内德维德": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "16",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "博格巴",
+  "bondAttr": "拦截"
+ },
+ "吉雷瑟": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "12",
+  "state": "JIESHA",
+  "ult": "all",
+  "bond": "普拉蒂尼",
+  "bondAttr": "拦截"
+ },
+ "兰帕德": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "8",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "杰拉德",
+  "bondAttr": "体力"
+ },
+ "杰拉德": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "17",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "兰帕德",
+  "bondAttr": "抢断"
+ },
+ "德容": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "15",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "佩佩",
+  "bondAttr": "抢断"
+ },
+ "里杰卡尔德": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "16",
+  "state": "SUDZ",
+  "ult": "4222",
+  "bond": "内德维德",
+  "bondAttr": "拦截"
+ },
+ "阿尔贝蒂尼": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "21",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "内斯塔",
+  "bondAttr": "体力"
+ },
+ "西蒙尼": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "16",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "戈丁",
+  "bondAttr": "抢断"
+ },
+ "施魏因施泰格": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "8",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "坎通纳",
+  "bondAttr": "体力"
+ },
+ "古铁雷斯": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "21",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "拉米",
+  "bondAttr": "体力"
+ },
+ "迪奥普": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "13",
+  "bond": "卡塞米罗",
+  "bondAttr": "抢断"
+ },
+ "加图索": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "15",
+  "bond": "比达尔",
+  "bondAttr": "抢断"
+ },
+ "比达尔": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "12",
+  "bond": "加图索",
+  "bondAttr": "抢断"
+ },
+ "博卡": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "8"
+ },
+ "郑智": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "13"
+ },
+ "李铁": {
+  "active": "JZQD",
+  "passive": "hp_up"
+ },
+ "特里格罗": {
+  "active": "JZQD",
+  "passive": "hp_up"
+ },
+ "埃拉索": {
+  "active": "JZQD",
+  "passive": "hp_up"
+ },
+ "肇俊哲": {
+  "active": "JZQD"
+ },
+ "R.埃尔南德斯": {
+  "active": "JZQD"
+ },
+ "于大宝": {
+  "active": "JZQD"
+ },
+ "帕萨雷拉": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "3",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "迪玛利亚",
+  "bondAttr": "拦截"
+ },
+ "加里内维尔": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "2",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "里奥费迪南德",
+  "bondAttr": "拦截"
+ },
+ "里奥费迪南德": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "4",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "加里内维尔",
+  "bondAttr": "拦截"
+ },
+ "博阿滕": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "4",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "阿拉巴",
+  "bondAttr": "体力"
+ },
+ "阿拉巴": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "2",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "博阿滕",
+  "bondAttr": "体力"
+ },
+ "吉梅内斯": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "4",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "戈丁",
+  "bondAttr": "拦截"
+ },
+ "菲利佩": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "3",
+  "state": "QZGS",
+  "ult": "3232",
+  "bond": "戈丁",
+  "bondAttr": "拦截"
+ },
+ "戈丁": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "12",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "马奎斯",
+  "bondAttr": "拦截"
+ },
+ "普约尔": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "5",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "哈维",
+  "bondAttr": "拦截"
+ },
+ "德波尔": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "3",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "特里",
+  "bondAttr": "拦截"
+ },
+ "赞布罗塔": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "2",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "维埃拉",
+  "bondAttr": "拦截"
+ },
+ "马尔蒂尼": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "3",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "卡纳瓦罗",
+  "bondAttr": "拦截"
+ },
+ "特里": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "4",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "德波尔",
+  "bondAttr": "拦截"
+ },
+ "阿尔巴": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "2",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "皮克",
+  "bondAttr": "体力"
+ },
+ "皮克": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "3",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "博阿滕",
+  "bondAttr": "体力"
+ },
+ "马斯切拉诺": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "4",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "皮克",
+  "bondAttr": "体力"
+ },
+ "贝肯鲍尔": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "4",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "马特乌斯",
+  "bondAttr": "拦截"
+ },
+ "巴雷西": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "6",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "博比摩尔",
+  "bondAttr": "拦截"
+ },
+ "卡纳瓦罗": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "2",
+  "state": "SUDJ",
+  "ult": "all",
+  "bond": "克鲁伊夫",
+  "bondAttr": "拦截"
+ },
+ "瓦拉内": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "2",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "拉莫斯",
+  "bondAttr": "抢断"
+ },
+ "罗伯特卡洛斯": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "3",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "卡福",
+  "bondAttr": "抢断"
+ },
+ "马塞洛": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "3",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "拉莫斯",
+  "bondAttr": "抢断"
+ },
+ "达尼洛": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "5",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "拉莫斯",
+  "bondAttr": "抢断"
+ },
+ "拉莫斯": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "4",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "罗伯特卡洛斯",
+  "bondAttr": "抢断"
+ },
+ "卡福": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "2",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "罗伯特卡洛斯",
+  "bondAttr": "抢断"
+ },
+ "蒂亚戈席尔瓦": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "5",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "罗伯特卡洛斯",
+  "bondAttr": "抢断"
+ },
+ "佩佩": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "13",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "德容",
+  "bondAttr": "抢断"
+ },
+ "卡瓦哈尔": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "4",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "卡西利亚",
+  "bondAttr": "抢断"
+ },
+ "胡梅尔斯": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "5",
+  "state": "QZGS",
+  "ult": "3133",
+  "bond": "博阿滕",
+  "bondAttr": "拦截"
+ },
+ "拉姆": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "2",
+  "state": "SUDZ",
+  "ult": "3133",
+  "bond": "厄齐尔",
+  "bondAttr": "抢断"
+ },
+ "马特拉齐": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "12",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "齐达内",
+  "bondAttr": "抢断"
+ },
+ "萨穆埃尔": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "3",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "萨内蒂",
+  "bondAttr": "拦截"
+ },
+ "萨内蒂": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "2",
+  "state": "JIESHA",
+  "ult": "5311",
+  "bond": "萨穆埃尔",
+  "bondAttr": "抢断"
+ },
+ "内斯塔": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "13",
+  "state": "JIESHA",
+  "ult": "5311",
+  "bond": "斯坦姆",
+  "bondAttr": "抢断"
+ },
+ "斯坦姆": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "5",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "内斯塔",
+  "bondAttr": "抢断"
+ },
+ "萨维奇": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "6",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "莫亚",
+  "bondAttr": "拦截"
+ },
+ "乌姆蒂蒂": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "5",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "特尔施特根",
+  "bondAttr": "体力"
+ },
+ "埃弗拉": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "6",
+  "state": "SUDZ",
+  "ult": "3232",
+  "bond": "斯坦姆",
+  "bondAttr": "体力"
+ },
+ "孔帕尼": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "4",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "兰帕德",
+  "bondAttr": "拦截"
+ },
+ "拉米": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "3",
+  "state": "QZGS",
+  "ult": "5311",
+  "bond": "古铁雷斯",
+  "bondAttr": "体力"
+ },
+ "维克托鲁伊兹": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "17",
+  "state": "QZGS",
+  "ult": "4222",
+  "bond": "萨姆埃尔",
+  "bondAttr": "拦截"
+ },
+ "大卫路易斯": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "4",
+  "state": "SUDZ",
+  "ult": "4222",
+  "bond": "蒂亚戈席尔瓦",
+  "bondAttr": "抢断"
+ },
+ "米哈伊洛维奇": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "17",
+  "bond": "科尔巴多",
+  "bondAttr": "抢断"
+ },
+ "科尔多巴": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "5",
+  "bond": "巴蒂斯图塔",
+  "bondAttr": "抢断"
+ },
+ "卢西奥": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "4",
+  "bond": "马塞洛",
+  "bondAttr": "拦截"
+ },
+ "阿尔维斯": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "2",
+  "bond": "埃佛拉",
+  "bondAttr": "抢断"
+ },
+ "纳乔": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "6",
+  "bond": "阿雷奥拉",
+  "bondAttr": "拦截"
+ },
+ "拉波尔特": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "4",
+  "bond": "A.比达尔",
+  "bondAttr": "抢断"
+ },
+ "阿德里亚诺": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "3",
+  "bond": "A.比达尔",
+  "bondAttr": "抢断"
+ },
+ "A.比达尔": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "2",
+  "bond": "阿德里亚诺",
+  "bondAttr": "抢断"
+ },
+ "卡斯特罗": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "5",
+  "bond": "阿尔瓦莱兹",
+  "bondAttr": "拦截"
+ },
+ "威林顿": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "8",
+  "bond": "奥乔亚",
+  "bondAttr": "拦截"
+ },
+ "洛班": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "2"
+ },
+ "贝纳尔多": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "4"
+ },
+ "阿萨米": {
+  "active": "JZQD",
+  "passive": "hp_up",
+  "num": "4"
+ },
+ "范志毅": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "5"
+ },
+ "马蒂厄": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "5"
+ },
+ "巴宾": {
+  "active": "JZQD",
+  "passive": "intercept_up",
+  "num": "3"
+ },
+ "科洛兹耶扎克": {
+  "active": "JZQD",
+  "passive": "def_up",
+  "num": "6"
+ },
+ "戴琳": {
+  "active": "JZQD",
+  "passive": "def_up"
+ },
+ "谭望嵩": {
+  "active": "JZQD",
+  "passive": "def_up"
+ },
+ "马林": {
+  "active": "JZQD",
+  "passive": "def_up"
+ },
+ "卡里科": {
+  "active": "JZQD",
+  "passive": "hp_up"
+ },
+ "周挺": {
+  "active": "JZQD",
+  "passive": "def_up"
+ },
+ "孙继海": {
+  "active": "JZQD",
+  "passive": "def_up"
+ },
+ "秦升": {
+  "active": "JZQD",
+  "passive": "def_up"
+ },
+ "维佐": {
+  "active": "JZQD"
+ },
+ "费莱尼": {
+  "active": "JZQD",
+  "num": "15",
+  "ult": "3232",
+  "bond": "罗伊基恩"
+ },
+ "罗纳德科曼": {
+  "active": "JZQD",
+  "num": "8",
+  "ult": "3133",
+  "bond": "大劳德鲁普"
+ },
+ "亚亚图雷": {
+  "active": "JZQD",
+  "num": "6",
+  "ult": "5311",
+  "bond": "李惠堂"
+ },
+ "博尔特": {
+  "active": "JZQD",
+  "num": "8",
+  "ult": "3232",
+  "bond": "坎通纳"
+ },
+ "马奎斯": {
+  "active": "JZQD",
+  "num": "6",
+  "ult": "3133",
+  "bond": "皮克"
+ },
+ "厄齐尔": {
+  "active": "CCCD",
+  "num": "11",
+  "ult": "3133",
+  "bond": "拉姆"
+ },
+ "法布雷加斯": {
+  "active": "CCCD",
+  "num": "15",
+  "ult": "5311",
+  "bond": "兰帕德"
+ },
+ "斯内德": {
+  "active": "JZCQ",
+  "num": "10",
+  "ult": "3232",
+  "bond": "范佩西"
+ },
+ "普斯卡什": {
+  "active": "DGJG",
+  "num": "7_1",
+  "ult": "4222",
+  "bond": "迪斯蒂法诺"
+ },
+ "克鲁伊维特": {
+  "active": "JS",
+  "num": "20",
+  "ult": "3133",
+  "bond": "梅西"
+ },
+ "博格坎普": {
+  "active": "DGJG",
+  "num": "10",
+  "ult": "4222",
+  "bond": "亨利"
+ }
+}

@@ -1,0 +1,17 @@
+save/
+*.db*
+*.sqlite*
+*.bak
+*.log
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+*.env*
+logs/
+node_modules/
+.DS_Store
+Thumbs.db
