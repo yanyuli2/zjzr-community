@@ -1,6 +1,6 @@
 # 《最佳阵容》本地单机交流版
 
-**非官方同好项目 · fix131 自备原包，本地生成客户端 · 资料征集中**
+**非官方同好项目 · fix131 修复版下载与本地生成 · 资料征集中**
 
 还记得你第一次拿到 B 级联赛冠军时，用的哪套阵容吗？或者你当年攒了多久，才换到第一件神奇装备？
 
@@ -14,15 +14,20 @@
 
 ## 从哪里开始
 
-**需要自备匹配的原版 APK。** 项目不提供 APK。请只使用你有权使用和修改的原版文件。Windows 助手在本机生成客户端，实际游玩还需要独立安卓模拟器、Node.js 和两条本机 ADB 转发。
+**已提供 [修复版 APK](https://github.com/yanyuli2/zjzr-community/releases/download/fix131/zjzr-fix131-local.apk)，可直接安装到空白安卓模拟器。** 不需要另找原包或运行生成工具。游戏进度保存在电脑上，还需启动配套服务，使用 Node.js 24.15.0 和 ADB 连接。请先看[安装与存档说明](https://github.com/yanyuli2/zjzr-community/blob/main/START.md)。
 
-1. [先看安装说明和原包校验值](https://github.com/yanyuli2/zjzr-community/blob/main/START.md)，再下载 [Windows 本地助手](https://github.com/yanyuli2/zjzr-community/releases/download/fix131/zjzr-fix131-local-kit.zip)。把自备原包拖到 `LocalMatch.exe` 上。
-2. **从零建队**可直接启动助手包的 `StartService.cmd`，游戏里留空进入 `guest`。
-3. **想先试后期玩法**可另下 [全解锁示例档](https://github.com/yanyuli2/zjzr-community/releases/download/fix131/zjzr-fix131-showcase.zip)。单独解压，关闭其他服务，只运行示例档的 `StartService.cmd`，在游戏里输入 **`showcase`**。不要覆盖或合并已有存档。
+| 想怎么玩 | 除 APK 外下载一份 | 启动后输入 |
+| --- | --- | --- |
+| 从头建队 | [Windows 本地助手](https://github.com/yanyuli2/zjzr-community/releases/download/fix131/zjzr-fix131-local-kit.zip)，只用里面的电脑端服务 | 留空进入 `guest` |
+| 直接体验后期 | [全解锁示例档](https://github.com/yanyuli2/zjzr-community/releases/download/fix131/zjzr-fix131-showcase.zip)，已含独立电脑端服务 | 小写 `showcase` |
+
+解压到新目录，双击其中的 `StartService.cmd`，按安装说明设置两条端口转发。只启动一份服务，不要合并存档。已有可用客户端的玩家可以继续用原来的安装，发布版与个人生成版的签名不同。
 
 示例队「绿茵同好队」为全新合成档。球队 150 级，48 名球员，15 套阵型，351 关三星。全解锁指已实现的本地玩法入口。资源正常消耗，球员收集和继承仍有条件。真实联机、历史赛事及未完成功能不在此列。
 
-[全部下载与文件校验](https://github.com/yanyuli2/zjzr-community/releases/tag/fix131) · [助手源码和构建说明](tools/local-match/) · [实测限制与常见问题](START.md)
+也可按说明用自己有权使用的匹配原包在 Windows 本地生成。请勿将已修改的 APK 拖入助手。
+
+[全部下载与校验值](https://github.com/yanyuli2/zjzr-community/releases/tag/fix131) · [助手源码和构建说明](tools/local-match/) · [实测限制与常见问题](START.md)
 
 - **想研究玩法**　从 [本地入口](start-local.js)、[比赛与养成逻辑](server/tcp-server/handlers/) 和 [客户端补丁](client-patch/Application.lua) 开始。
 - **想了解实测结果**　以下记录来自此前的独立测试环境。
